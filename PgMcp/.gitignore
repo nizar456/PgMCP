@@ -1,0 +1,31 @@
+# Build outputs
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Rr]elease/
+artifacts/
+
+# IDE & Editor folders
+.vs/
+.vscode/
+.idea/
+
+# User-specific files
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Test & Benchmark results
+[Tt]est[Rr]esult*/
+BenchmarkDotNet.Artifacts/
+
+# NuGet & Secrets
+*.nupkg
+*.snupkg
+.env
+.env.*
+
+# OS generated files
+.DS_Store
+Thumbs.db
